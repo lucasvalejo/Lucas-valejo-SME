@@ -1,0 +1,7 @@
+{
+  "name": "Esboço SME Conecta by Front Lucas Valejo",
+  "description": "Uma plataforma integrada para gestão de projetos educacionais, controle de vagas escolares e administração de servidores da educação.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
